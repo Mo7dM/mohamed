@@ -195,7 +195,7 @@ section {
 .sim canvas {
     display: block;
     width: 100%;
-    height: 150px;
+    height: 240px;
     border: 1px solid var(--line);
     border-radius: 6px;
 }
@@ -303,7 +303,7 @@ footer { margin-top: 4rem; border-top: 1px solid var(--line); padding-top: 2rem;
 footer h2 { font-size: 1.6rem; letter-spacing: -0.03em; margin-bottom: 0.4rem; }
 footer p { color: var(--muted); margin-bottom: 0.6rem; }
 footer .footer-note { font-size: 0.75rem; margin-top: 3rem; }
-.skip-link { position: absolute; top: -5rem; left: 1rem; padding: 0.5rem 1rem; background: var(--bg); z-index: 5; }
+.skip-link { position: absolute; top: -5rem; left: 1rem; padding: 0.5rem 1rem; background: var(--bg); z-index: 20; }
 .skip-link:focus { top: 1rem; }
 
 @media (max-width: 540px) {
